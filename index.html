@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b16" />
+    <meta name="description" content="A cinematic photo particle dissolve experience." />
+    <title>RGX — Photo Dissolve</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="RGX home"><span class="brand-mark">R</span><span>RGX<span class="brand-muted"> STUDIO</span></span></a>
+        <span class="top-tag"><i></i> PARTICLE EXPERIENCE</span>
+      </header>
+
+      <main class="stage">
+        <section class="intro">
+          <p class="eyebrow">A MOMENT, IN MOTION</p>
+          <h1>Let the moment <em>drift away.</em></h1>
+          <p class="subhead">A cinematic particle dissolve made from your photograph.</p>
+        </section>
+
+        <section class="visual-wrap" aria-label="Photo dissolve animation">
+          <div class="visual-frame">
+            <canvas id="scene" aria-label="Animated photo dissolving into glowing particles"></canvas>
+            <div class="frame-vignette"></div>
+            <div class="frame-caption"><span>01 / MEMORY</span><span id="stateLabel">READY TO DISSOLVE</span></div>
+            <div class="loader" id="loader"><span></span></div>
+          </div>
+        </section>
+
+        <section class="controls">
+          <div class="control-copy">
+            <span class="control-title">Your photograph</span>
+            <span class="control-note">Use the included photo or choose another one.</span>
+          </div>
+          <div class="actions">
+            <label class="upload-btn" for="photoInput">＋ Change photo</label>
+            <input id="photoInput" type="file" accept="image/*" />
+            <button class="play-btn" id="playBtn"><span class="play-icon">▶</span> Play dissolve</button>
+          </div>
+        </section>
+        <p class="hint">Tip: Press replay to watch the particles gather and dissolve again.</p>
+      </main>
+
+      <footer><span>CRAFTED WITH <b>✦</b> BY RGX</span><span>PHOTO PARTICLE STUDY · 2026</span></footer>
+    </div>
+    <script type="module" src="/src.js"></script>
+  </body>
+</html>
